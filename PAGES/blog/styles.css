@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;
+  font-family:ui-sans-serif,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+  background:#f7f7fb;
+  color:#16161a;
+  background: url('WhatsApp\ Image\ 2025-10-17\ at\ 09.40.08_d81ff3d2.jpg') center/cover no-repeat;
+}
+img{max-width:100%;display:block}
+.container{width:min(1100px,92%);margin-inline:auto}
+
+.masthead{background:#16161a;color:#eaeaf2;padding:2.2rem 0; background: url('WhatsApp\ Image\ 2025-10-17\ at\ 09.42.36_037e4f56.jpg');}
+.layout{display:grid;grid-template-columns:3fr 1fr;gap:1.25rem;margin-block:1.25rem}
+
+.card{background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,.05)}
+.card-body{padding:1rem}
+
+.posts{display:grid;gap:1rem}
+.post h2{margin:.25rem 0 .5rem}
+.btn{display:inline-block;padding:.5rem .8rem;border:1px solid #16161a;border-radius:10px}
+.btn:hover{background:#16161a;color:#fff}
+.btn:active{transform:translateY(1px)}
+
+.sidebar{display:grid;gap:1rem}
+.cats{list-style:none;padding:0;margin:.5rem 0 0;display:grid;gap:.25rem}
+.cats a{display:block;padding:.4rem .5rem;border-radius:8px}
+.cats a:hover{background:#f0f0f7}
+
+.foot{padding:1.2rem 0;border-top:1px solid #e5e5ef;background:#fff}
+
+/* Responsive */
+@media (max-width: 900px){
+  .layout{grid-template-columns:1fr}
+}

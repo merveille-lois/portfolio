@@ -1,0 +1,156 @@
+/* 🌐 Style général */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 🧭 Conteneur principal */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1000px;
+  gap: 2rem;
+}
+
+/* 🟦 Section gauche (logo + texte) */
+.left {
+  flex: 1;
+}
+
+.left h1 {
+  color: #1877f2;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.left p {
+  font-size: 1.2rem;
+  color: #1c1e21;
+}
+
+/* 🧾 Section droite (formulaire de connexion) */
+.right {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.right input {
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+}
+
+.right input:focus {
+  border-color: #1877f2;
+}
+
+.right button {
+  background-color: #1877f2;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.right button:hover {
+  background-color: #145dbf;
+}
+
+.right a {
+  text-align: center;
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.right a:hover {
+  text-decoration: underline;
+}
+
+/* 🟢 Ligne de séparation */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 1rem 0;
+}
+
+/* 🟢 Bouton “Créer un compte” */
+.create-btn {
+  background-color: #42b72a;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.create-btn:hover {
+  background-color: #36a420;
+}
+
+/* 📱 Responsive design */
+
+/* Tablettes */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left h1 {
+    font-size: 2.5rem;
+  }
+
+  .right {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+/* Téléphones */
+@media (max-width: 600px) {
+  .left h1 {
+    font-size: 2rem;
+  }
+
+  .left p {
+    font-size: 1rem;
+  }
+
+  .right {
+    padding: 1.5rem;
+  }
+
+  .right input,
+  .right button,
+  .create-btn {
+    font-size: 0.95rem;
+  }
+}

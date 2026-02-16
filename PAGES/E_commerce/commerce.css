@@ -1,0 +1,232 @@
+/* ===== STYLE GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.logo {
+  font-size: 1.6em;
+  color: #111;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #ffb100;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffb100;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* ===== HERO SECTION ===== */
+#hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url('—Pngtree—blue\ gemstone\ cufflinks\ with\ elegant_17355119.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 3em;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.hero-content button {
+  background: #ffb100;
+  border: none;
+  padding: 15px 35px;
+  color: #222;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.hero-content button:hover {
+  background: #ffc933;
+  transform: scale(1.08);
+}
+
+/* ===== PRODUITS ===== */
+#produits {
+  padding: 80px 10%;
+  background: #fff;
+  text-align: center;
+}
+
+#produits h2 {
+  font-size: 2.5em;
+  margin-bottom: 50px;
+  color: #222;
+  position: relative;
+}
+
+#produits h2::after {
+  content: "";
+  width: 100px;
+  height: 4px;
+  background: #ffb100;
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.produits-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.produit {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 270px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.produit:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.produit img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.produit h3 {
+  font-size: 1.2em;
+  color: #111;
+}
+
+.produit p {
+  color: #777;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.produit button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.produit button:hover {
+  background: #ffb100;
+  color: #111;
+  transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px 10px;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+footer p:first-child {
+  color: #ffb100;
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .produits-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #hero {
+    height: 70vh;
+    padding: 40px 20px;
+  }
+
+  .hero-content h2 {
+    font-size: 2em;
+  }
+
+  .hero-content button {
+    padding: 12px 25px;
+  }
+}
+

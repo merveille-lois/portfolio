@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lois is Coding</title>
+    <link rel="stylesheet" href="./CSS/Accueil.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <div class="headerContainer">
+        <header>
+            <div class="logo">Loïs.<span>is.</span>coding</div>
+            <span class="hamburger" id="hamburger"><i class="fa-solid fa-bars btn-hamburger"></i></span>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#accueil" class="active" data-key="menuHome">Home</a></li>
+                    <li><a href="#test" data-key="menuAbout">About</a></li>
+                    <li><a href="#skill" data-key="menuSkills">Skills</a></li>
+                    <li><a href="#Services" data-key="menuServices">Services</a></li>
+                    <li><a href="#Projects" data-key="menuProjects">Projects</a></li>
+                    <li><a href="#Gallery" data-key="menuGallery">Gallery</a></li>
+                    <li><a href="#Contact" data-key="menuContact">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- AJOUT THEME -->
+            <button id="themeToggle"
+                style="background:none;border:none;font-size:20px;cursor:pointer;color:#22C55E;">🌙</button>
+
+            <!-- AJOUT LANGUE -->
+            <select id="langSelect"
+                style="background:#000;color:#6C63FF;border:1px solid #6C63FF;border-radius:6px;padding:4px 6px;">
+                <option value="fr">FR</option>
+                <option value="en">EN</option>
+            </select>
+        </header>
+        <nav class="menu-mobile" id="menu-mobile">
+            <ul>
+                <li><a href="#accueil" class="active" data-key="menuHome">Home</a></li>
+                <li><a href="#text" data-key="menuAbout">About</a></li>
+                <li><a href="#skill" data-key="menuSkills">Skills</a></li>
+                <li><a href="#Services" data-key="menuServices">Services</a></li>
+                <li><a href="#Projects" data-key="menuProjects">Projects</a></li>
+                <li><a href="#Gallery" data-key="menuGallery">Gallery</a></li>
+                <li><a href="#Contact" data-key="menuContact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- ===== HERO SECTION ===== -->
+
+        <section class="hero" id="accueil">
+            <div class="content">
+                <h1 data-key="heroTitle">MABOUSSO MEKONTCHOU MERVEILLE LOÏS</h1>
+                <h2 data-key="heroJob">Développeuse Web</h2>
+                <p data-key="heroDescription">Je suis étudiante à l'Institut Universitaire Saint-Jean Ingénieur de
+                    Yaoundé. Je fais Licence 1 en Conception et Développement d'Application pour l'Économie Numérique.
+                </p>
+                <div class="buttons">
+                    <a href="#" class="btn hire" data-key="btnHire">Engagez-moi</a>
+                    <a href="#Contact" class="btn talk" data-key="btnTalk">Discutons</a>
+                </div>
+                <div class="socials">
+                    <span class=""><a href="https://www.facebook.com/share/1A8WmjcpJb/?mibextid=wwXIfr">
+                            <i class="fab fa-facebook"></i>
+                        </a></span>
+                    <span class=""><a
+                            href="https://www.instagram.com/lois_merveille?igsh=ZDlkcHd6eXV1cnM%3D&utm_source=qr">
+                            <i class="fab fa-instagram"></i>
+                        </a></span>
+                    <span class=""><a
+                            href="https://www.linkedin.com/in/merveille-lo%C3%AFs-mabousso-mekontchou-0a379b351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
+                            <i class="fab fa-linkedin"></i>
+                        </a></span>
+                    <span class=""><a href="https://github.com/merveille-lois">
+                            <i class="fab fa-github"></i>
+                        </a></span>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./IMAGES/EAU.jpeg" alt="">
+            </div>
+    </div>
+    </section>
+
+    <!-- ABOUT SECTION  -->
+    <section class="about" id="test">
+        <h2><span data-key="aboutTitle">À propos</span> <span data-key="aboutTitleSpan">de Moi</span></h2>
+        <div class="Title">
+            <p class="subtitle" data-key="aboutSubtitle">
+                Chaque ligne de code que j'écris est une nouvelle façon de résoudre un problème et donner vie à une
+                idée.
+            </p>
+        </div>
+        <div class="Me">
+            <div class="personnelle">
+                <div class="Personnal"><br>
+                    <h3 data-key="personalDetails">Détails personnels</h3><br>
+                    <input type="text" readonly value="07/07/2007">
+                    <input type="text" readonly value="+237 681288959">
+                    <input type="text" readonly value="merveillesmabousso@gmail.com">
+                    <input type="text" readonly value="Cité-verte, Yoyo bar">
+                    <input type="text" readonly value="Étudiante">
+                </div><br>
+
+                <div class="Edu">
+                    <h3 data-key="education">Formation</h3><br>
+                    <p data-key="edu1">BEPC: Collège Catholique Bilingue Saint-Benoît (2020-2021)</p>
+                    <p data-key="edu2">Probatoire: Collège Mgr François Xavier Vogt (2022-2023)</p>
+                    <p data-key="edu3">Baccalauréat: Collège Mgr François Xavier Vogt (2023-2024)</p>
+                    <p data-key="edu4">Licence 1: Institut Universitaire Saint-Jean Ingénieur (2025-2026)</p>
+                </div>
+            </div>
+
+            <section class="loisirs">
+                <h3 data-key="myInterests">Mes centres d'intérêt</h3>
+                <div class="loisirs-container">
+                    <div class="loisir">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <p data-key="games">Jeux</p>
+                    </div>
+                    <div class="loisir">
+                        <i class="fa-solid fa-music"></i>
+                        <p data-key="music">Musique</p>
+                    </div>
+                    <div class="loisir">
+                        <i class="fa-solid fa-film"></i>
+                        <p data-key="cinema">Cinéma</p>
+                    </div>
+                    <div class="loisir">
+                        <i class="fa-solid fa-plane"></i>
+                        <p data-key="travel">Voyage</p>
+                    </div>
+                    <div class="loisir">
+                        <i class="fa-solid fa-utensils"></i>
+                        <p data-key="cooking">Cuisine</p>
+                    </div>
+                    <div class="loisir">
+                        <i class="fa-solid fa-hands-praying"></i>
+                        <p data-key="prayer">Prière</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION  -->
+    <section class="skills" id="skill">
+        <div class="compet">
+            <h2><span data-key="skillsTitle">Mes</span> <span data-key="skillsTitleSpan">Compétences</span></h2>
+            <p class="subtitle" data-key="skillsSubtitle">
+                Je développe mes compétences jour après jour, avec patience et détermination. Chaque compétence que
+                je pratique me rapproche de l'excellence.
+            </p>
+            <div class="skills-container">
+
+                <div class="column">
+                    <div class="skill">
+                        <span>Php</span>
+                        <span class="percent">20%</span>
+                        <div class="bar">
+                            <div class="progress" style="width:20%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>HTML5</span>
+                        <span class="percent">85%</span>
+                        <div class="bar">
+                            <div class="progress" style="width:85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>JavaScript</span>
+                        <span class="percent">65%</span>
+                        <div class="bar">
+                            <div class="progress" style="width:65%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="skill">
+                        <span>C,C++,C#</span>
+                        <span class="percent">15%</span>
+                        <div class="bar">
+                            <div class="progress" style="width:15%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>CSS3</span>
+                        <span class="percent">68%</span>
+                        <div class="bar">
+                            <div class="progress" style="width:68%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>Python</span>
+                        <span class="percent">15%</span>
+                        <div class="bar">
+                            <div class="progress" style="width:15%"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="service" id="Services">
+        <div class="serv">
+            <h2><span data-key="servicesTitle">Mes</span> <span data-key="servicesTitleSpan">Services</span></h2>
+            <p class="subtitle" data-key="servicesSubtitle">
+                Je transforme vos besoins en solutions simples, efficaces et durables.
+            </p>
+
+            <div class="services-container">
+                <!-- SERVICE 1 -->
+                <div class="service-card">
+                    <h3 data-key="service1Title">Concepteur</h3>
+                    <p class="short-text" data-key="service1Short">Design UX/UI — Création d'interfaces modernes.
+                    </p>
+                    <button class="btn-more" data-key="btnMore">Voir plus</button>
+                    <div class="full-description">
+                        <p data-key="service1Full">
+                            Le concepteur UX/UI crée des interfaces élégantes, intuitives et centrées sur
+                            l'utilisateur...
+                        </p>
+                    </div>
+                </div>
+
+                <!-- SERVICE 2 -->
+                <div class="service-card">
+                    <h3 data-key="service2Title">Développeur</h3>
+                    <p class="short-text" data-key="service2Short">Développement web — Frontend & Backend.</p>
+                    <button class="btn-more" data-key="btnMore">Voir plus</button>
+                    <div class="full-description">
+                        <p data-key="service2Full">
+                            Le développeur transforme les maquettes en applications fonctionnelles...
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION-->
+    <section class="projet" id="Projects">
+        <div class="pro">
+            <h2><span data-key="projectsTitle">Mes</span> <span data-key="projectsTitleSpan">Projets</span></h2>
+            <p class="subtitle" data-key="projectsSubtitle">
+                Chaque projet est une chance de créer quelque chose de meilleur qu'hier.
+            </p>
+        </div>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3 data-key="project1Title">Projet 1</h3>
+                <p data-key="project1Desc">Blog Professionnel</p>
+                <button class="btn-more" data-target="popup1" data-key="btnMore">Voir plus</button>
+            </div>
+            <div class="project-card">
+                <h3 data-key="project2Title">Projet 2</h3>
+                <p data-key="project2Desc">Formulaire d'inscription</p>
+                <button class="btn-more" data-target="popup2" data-key="btnMore">Voir plus</button>
+            </div>
+            <div class="project-card">
+                <h3 data-key="project3Title">Projet 3</h3>
+                <p data-key="project3Desc">Site restaurant</p>
+                <button class="btn-more" data-target="popup3" data-key="btnMore">Voir plus</button>
+            </div>
+        </div>
+
+        <!-- Popups -->
+        <div class="popup-overlay" id="popup1">
+            <div class="popup-box">
+                <h2 data-key="project1Desc">Blog Professionnel</h2>
+                <p data-key="project1Full">Blog dynamique avec gestion des articles...</p>
+                <button class="close-popup" data-key="btnClose">Fermer</button>
+            </div>
+        </div>
+        <div class="popup-overlay" id="popup2">
+            <div class="popup-box">
+                <h2 data-key="project2Desc">Formulaire d'inscription</h2>
+                <p data-key="project2Full">Formulaire moderne avec validation...</p>
+                <button class="close-popup" data-key="btnClose">Fermer</button>
+            </div>
+        </div>
+        <div class="popup-overlay" id="popup3">
+            <div class="popup-box">
+                <h2 data-key="project3Desc">Site Restaurant</h2>
+                <p data-key="project3Full">Site vitrine complet : menu, réservation...</p>
+                <button class="close-popup" data-key="btnClose">Fermer</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Gallery WITH MULTIPLE CAROUSELS ===== -->
+
+    <section class="gallery" id="gallery">
+        <div class="galerie">
+            <h2>Ma <span>Galerie</span> de Projets</h2>
+
+            <div class="carousel-wrapper">
+                <!-- Compteur de slides -->
+                <div class="slide-counter">
+                    <span class="current-slide">1</span> / <span class="total-slides">4</span>
+                </div>
+
+                <!-- Container du carrousel -->
+                <div class="carousel-container">
+                    <div class="carousel-track">
+
+                        <!-- Projet 1 -->
+                        <div class="carousel-item">
+                            <a href="/PAGES/formulaire/devoir 2.html" class="project-link">
+                                <div class="project-image-container">
+                                    <img src="/IMAGES/form.jpeg" alt="Projet 1" class="project-image">
+                                    <div class="project-overlay"></div>
+                                    <div class="view-project-badge">Voir le projet →</div>
+
+                                    <div class="project-info">
+                                        <h3 class="project-title">Formulaire</h3>
+                                        <p class="project-description">
+                                            Un formulaire moderne et responsive développé avec HTML5, CSS3 et
+                                            JavaScript pour enregistrer les etudiants.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span class="tag">HTML5</span>
+                                            <span class="tag">CSS3</span>
+                                            <span class="tag">JavaScript</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Projet 2 -->
+                        <div class="carousel-item">
+                            <a href="/PAGES/E_commerce/commerce.html" class="project-link">
+                                <div class="project-image-container">
+                                    <img src="/IMAGES/image_1_1768281477409.jpg" alt="Projet 2" class="project-image">
+                                    <div class="project-overlay"></div>
+                                    <div class="view-project-badge">Voir le projet →</div>
+
+                                    <div class="project-info">
+                                        <h3 class="project-title">Site E-commerce</h3>
+                                        <p class="project-description">
+                                            Plateforme de vente en ligne avec panier d'achat, système de paiement
+                                            sécurisé et interface d'administration complète.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span class="tag">HTML5</span>
+                                            <span class="tag">CSS3</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Projet 3 -->
+                        <div class="carousel-item">
+                            <a href="/PAGES/facebook/facebook.html" class="project-link">
+                                <div class="project-image-container">
+                                    <img src="/IMAGES/facebook.jpeg" alt="Projet 3" class="project-image">
+                                    <div class="project-overlay"></div>
+                                    <div class="view-project-badge">Voir le projet →</div>
+
+                                    <div class="project-info">
+                                        <h3 class="project-title">Facebook</h3>
+                                        <p class="project-description">
+                                            La page de connexion de facebook responsive avec HTML ET CSS
+                                            .
+                                        </p>
+                                        <div class="project-tags">
+                                            <span class="tag">HTML5</span>
+                                            <span class="tag">CSS3</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Projet 4 -->
+                        <div class="carousel-item">
+                            <a href="/PAGES/blog 1/index.html" class="project-link">
+                                <div class="project-image-container">
+                                    <img src="/IMAGES/blog.jpeg" alt="Projet 4" class="project-image">
+                                    <div class="project-overlay"></div>
+                                    <div class="view-project-badge">Voir le projet →</div>
+
+                                    <div class="project-info">
+                                        <h3 class="project-title">Blog Professionnel</h3>
+                                        <p class="project-description">
+                                            Blog dynamique qui fait decouvrir les articles inspirant la technologie, 
+                                            la vie quotidienne et le developpement personnel.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span class="tag">HTML5</span>
+                                            <span class="tag">CSS3</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Boutons de navigation -->
+                <button class="carousel-button prev" aria-label="Projet précédent">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-button next" aria-label="Projet suivant">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Indicateurs -->
+                <div class="carousel-indicators">
+                    <div class="indicator-dot active" data-slide="0"></div>
+                    <div class="indicator-dot" data-slide="1"></div>
+                    <div class="indicator-dot" data-slide="2"></div>
+                    <div class="indicator-dot" data-slide="3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==== CONTACT SECTION ==== -->
+    <section class="contact" id="Contact">
+    <div class="cont">
+        <h2><span data-key="contactTitle">Contactez</span><span data-key="contactTitleSpan">-moi</span></h2>
+        <p class="subtitle" data-key="contactSubtitle">
+            Connectons-nous et transformons les idées en réalité. La collaboration commence par un simple bonjour.
+        </p>
+    </div>
+    
+    <section class="contact-wrapper">
+        <div class="contact-card">
+            <div class="left-box">
+                <form id="contactForm">
+                    <input 
+                        type="text" 
+                        name="firstName"
+                        data-key="contactFirstName" 
+                        placeholder="Entrez votre prénom"
+                        autocomplete="given-name"
+                        required>
+                    
+                    <input 
+                        type="text" 
+                        name="lastName"
+                        data-key="contactLastName" 
+                        placeholder="Entrez votre nom"
+                        autocomplete="family-name"
+                        required>
+                    
+                    <input 
+                        type="email" 
+                        name="email"
+                        data-key="contactEmail" 
+                        placeholder="Entrez votre email"
+                        autocomplete="email"
+                        required>
+                    
+                    <input 
+                        type="tel" 
+                        name="phone"
+                        data-key="contactPhone" 
+                        placeholder="Entrez votre numéro"
+                        autocomplete="tel"
+                        required>
+                    
+                    <input 
+                        type="text" 
+                        name="subject"
+                        data-key="contactSubject" 
+                        placeholder="Entrez le sujet"
+                        required>
+                    
+                    <textarea 
+                        name="message"
+                        data-key="contactMessage" 
+                        placeholder="Message"
+                        rows="5" 
+                        required></textarea>
+                    
+                    <button type="submit" class="btn-gradient" data-key="btnSend">
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+            
+            <div class="right-box">
+                <h1 data-key="contactWelcome">BIENVENUE !</h1>
+                <p data-key="contactText">
+                    Les grands projets commencent par un simple message. 
+                    Construisons quelque chose d'incroyable ensemble.
+                </p>
+            </div>
+        </div>
+    </section>
+</section>
+
+    <a href="./Accueil.html" class="back-to-top" id="backToTop">&#8679</a>
+
+<!-- ===== FOOTER SECTION ===== -->
+<footer class="footer">
+    <div class="footer-content">
+        
+        <!-- Réseaux sociaux -->
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/share/1A8WmjcpJb/?mibextid=wwXIfr" target="_blank" aria-label="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/lois_merveille?igsh=ZDlkcHd6eXV1cnM%3D&utm_source=qr" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/merveille-lo%C3%AFs-mabousso-mekontchou-0a379b351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/merveille-lois" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+
+        
+        
+        <!-- Copyright -->
+        <p class="footer-copyright">
+            &copy; <span id="currentYear"></span> 
+            <span class="footer-name">Loïs Mabousso. TOUS DROITS RESERVES</span>
+        </p>
+        
+        <!-- Made with love -->
+        <p class="footer-credit">
+            <span data-key="footerMadeWith">Fait avec</span> 
+            <i class="fas fa-heart"></i> 
+            <span data-key="footerBy">par Loïs</span>
+        </p>
+        
+    </div>
+</footer>
+
+<script>
+// Mettre à jour l'année automatiquement
+document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+    <script src="./SCRIPT/Accueil.js"></script>
+</body>
+
+</html>

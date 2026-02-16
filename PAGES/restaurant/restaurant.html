@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant L'Épicurien</title>
+  <link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">L'Épicurien</div>
+      <nav>
+        <ul class="nav">
+          <li><a href="#hero">Accueil</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#resa">Réservation</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-box">
+      <h1>Saveurs de saison</h1>
+      <p>Cuisine locale, produits frais, ambiance chaleureuse.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Tableau Menu -->
+    <section id="menu" class="menu">
+      <h2>Menu</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Plat</th>
+            <th>Prix</th>
+            <th>Image</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ndole</td>
+            <td>22 $</td>
+            <td><img src="Ndole.jpg" alt="Plat"></td>
+          </tr>
+          <tr>
+            <td>Saumon grillé & citron</td>
+            <td>26 $</td>
+            <td><img src="Saumon .jpg" alt="Plat"></td>
+          </tr>
+          <tr>
+            <td>Taro</td>
+            <td>25 $</td>
+            <td><img src="Taro.jpg" alt="Plat"></td>
+          </tr>
+          <tr>
+            <td>Koki</td>
+            <td>25 $</td>
+            <td><img src="Koki.jpg" alt="Plat"></td>
+          </tr>
+          <tr>
+            <td>Salade César</td>
+            <td>14 $</td>
+            <td><img src="Salade.jpg" alt="Plat"></td>
+          </tr>
+          <tr>
+            <td>Salade de fruits</td>
+            <td>9 $</td>
+            <td><img src="Fruits.jpg" alt="Dessert"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Formulaire de réservation -->
+    <section id="resa" class="resa">
+      <h2>Réserver une table</h2>
+      <form class="form">
+        <div class="grid">
+          <label>Nom
+            <input type="text" required placeholder="Votre nom complet">
+          </label>
+          <label>Email
+            <input type="email" required placeholder="vous@exemple.com">
+          </label>
+          <label>Date
+            <input type="date" required>
+          </label>
+          <label>Nombre de personnes
+            <input type="number" min="1" max="12" value="2" required>
+          </label>
+        </div>
+        <label>Message
+          <textarea rows="4" placeholder="Intolérances, préférences, etc."></textarea>
+        </label>
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Adresse</h4>
+        <p>100 Rue Jasper, Edmonton, AB</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+1 (780) 555‑0123 · <a href="#">email@epicurien.example</a></p>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Mar‑Dim : 11h30–22h00</p>
+      </div>
+    </div>
+    <p class="copy">© 2025 L'Épicurien</p>
+  </footer>
+</body>
+</html>

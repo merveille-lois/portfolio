@@ -1,0 +1,210 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  color: #1c1e21;
+  line-height: 1.6;
+    background: url('WhatsApp\ Image\ 2025-10-17\ at\ 09.40.08_d81ff3d2.jpg') center/cover no-repeat;
+}
+
+/* ===================== CONTAINER ===================== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+  background-color: #1877f2; /* bleu Facebook */
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ffd700;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+  background: url('WhatsApp\ Image\ 2025-10-17\ at\ 09.42.36_037e4f56.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.hero .btn {
+  background-color: #ffd700;
+  color: #1877f2;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.hero .btn:hover {
+  background-color: white;
+  transform: scale(1.05);
+}
+
+/* ===================== ARTICLES ===================== */
+.posts {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 colonne sur mobile */
+  gap: 150px;
+  margin: 50px 0;
+  padding-inline: 50px;
+  justify-content: center;
+}
+
+.post {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.post img {
+  width: 100%;
+  display: block;
+}
+
+.post-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* pousse le bouton en bas */
+  flex-grow: 1;
+}
+
+.post-body h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.post-body p {
+  margin-bottom: 15px;
+  color: #555;
+  flex-grow: 1; /* force les paragraphes à occuper l’espace */
+}
+
+.post-body .btn {
+  align-self: start;
+  background-color: #1877f2;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.post-body .btn:hover {
+  background-color: #ffd700;
+  color: #1877f2;
+  transform: scale(1.05);
+}
+
+.post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (min-width: 768px) {
+  .posts {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch; /* tous les articles ont la même hauteur */
+  }
+}
+
+@media (min-width: 1024px) {
+  .posts {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+  }
+}
+
+
+/* ===================== FOOTER ===================== */
+.footer {
+  background-color: #1c1e21;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (min-width: 768px) {
+  .posts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .posts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero h2 {
+    font-size: 3rem;
+  }
+
+  .hero p {
+    font-size: 1.3rem;
+  }
+}
+
+
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription Événement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Formulaire d'inscription</h1>
+
+  <!-- ===== Formulaire ===== -->
+  <form id="form-inscription">
+    <fieldset>
+      <legend>Informations personnelles</legend>
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" required maxlength="30"><br><br>
+
+      <label for="prenom">Prénom :</label>
+      <input type="text" id="prenom" name="prenom" required maxlength="30"><br><br>
+
+      <label for="email">Email :</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="tel">Téléphone :</label>
+      <input type="tel" id="tel" name="tel" required pattern="[0-9]{9,12}" placeholder="Ex: 690123456"><br><br>
+
+      <label for="age">Âge :</label>
+      <input type="number" id="age" name="age" required min="18" max="99"><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Préférences événement</legend>
+      <p><b>Sessions :</b></p>
+      <input type="checkbox" id="atelier1" name="sessions" value="Conférence 1">
+      <label for="atelier1">Conférence 1</label><br>
+      <input type="checkbox" id="atelier2" name="sessions" value="Conférence 2">
+      <label for="atelier2">Conférence 2</label><br>
+      <input type="checkbox" id="atelier3" name="sessions" value="Atelier pratique">
+      <label for="atelier3">Atelier pratique</label><br><br>
+
+      <p><b>Régime alimentaire :</b></p>
+      <input type="radio" id="normal" name="regime" value="Normal" required>
+      <label for="normal">Normal</label>
+      <input type="radio" id="vegetarien" name="regime" value="Végétarien">
+      <label for="vegetarien">Végétarien</label>
+      <input type="radio" id="halal" name="regime" value="Halal">
+      <label for="halal">Halal</label><br><br>
+
+      <label for="activite">Choix activité :</label>
+      <select id="activite" name="activite">
+        <option value="Football">Tournoi de football</option>
+        <option value="Basketball">Tournoi de basketball</option>
+        <option value="Hackathon">Hackathon</option>
+      </select><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Autres informations</legend>
+      <label for="bio">Commentaires :</label><br>
+      <textarea id="bio" name="bio" rows="5" cols="30"></textarea>
+    </fieldset><br>
+
+    <button type="submit">Envoyer</button>
+    <button type="reset">Réinitialiser</button>
+  </form>
+
+  <!-- ===== Résumé ===== -->
+  <div id="resume" style="display:none; margin-top:20px; background:#fff; color:#000; padding:20px; border-radius:10px;">
+    <h2>Résumé de votre inscription</h2>
+    <div id="resume-content"></div>
+    <button id="confirmer">Confirmer</button>
+    <button id="modifier">Modifier</button>
+  </div>
+
+  <!-- ===== JavaScript ===== -->
+  <script>
+    const form = document.getElementById("form-inscription");
+    const resumeDiv = document.getElementById("resume");
+    const resumeContent = document.getElementById("resume-content");
+    const confirmerBtn = document.getElementById("confirmer");
+    const modifierBtn = document.getElementById("modifier");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault(); // empêche l’envoi immédiat
+
+      // Récupérer les valeurs
+      const nom = document.getElementById("nom").value;
+      const prenom = document.getElementById("prenom").value;
+      const email = document.getElementById("email").value;
+      const tel = document.getElementById("tel").value;
+      const age = document.getElementById("age").value;
+      const activite = document.getElementById("activite").value;
+      const bio = document.getElementById("bio").value;
+
+      // Sessions (checkbox)
+      let sessions = [];
+      document.querySelectorAll("input[name='sessions']:checked").forEach(cb => {
+        sessions.push(cb.value);
+      });
+
+      // Régime alimentaire (radio)
+      let regime = document.querySelector("input[name='regime']:checked")?.value;
+
+      // Construire le résumé
+      resumeContent.innerHTML = `
+        <p><b>Nom :</b> ${nom}</p>
+        <p><b>Prénom :</b> ${prenom}</p>
+        <p><b>Email :</b> ${email}</p>
+        <p><b>Téléphone :</b> ${tel}</p>
+        <p><b>Âge :</b> ${age}</p>
+        <p><b>Sessions choisies :</b> ${sessions.join(", ") || "Aucune"}</p>
+        <p><b>Régime alimentaire :</b> ${regime || "Non précisé"}</p>
+        <p><b>Activité :</b> ${activite}</p>
+        <p><b>Commentaires :</b> ${bio || "Aucun"}</p>
+      `;
+
+      // Afficher résumé
+      form.style.display = "none";
+      resumeDiv.style.display = "block";
+    });
+
+    // Bouton Modifier → retour au formulaire
+    modifierBtn.addEventListener("click", function() {
+      resumeDiv.style.display = "none";
+      form.style.display = "block";
+    });
+
+    // Bouton Confirmer → redirection vers merci.html
+    confirmerBtn.addEventListener("click", function() {
+      window.location.href = "merci.html";
+    });
+  </script>
+</body>
+</html>

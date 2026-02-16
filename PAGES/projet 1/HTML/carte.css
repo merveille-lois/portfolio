@@ -1,0 +1,159 @@
+body{
+    background-image: url("/Images/WhatsApp\ Image\ 2025-10-07\ at\ 04.31.29_ef00b5dc.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+.produit {
+    border: 3px solid #007BFF;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+  .produit img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  .produit .prix {
+    color: #28a745; 
+    font-weight: bold;
+  }
+  
+  .boutons {
+    text-align: center;
+    margin: 20px;
+  }
+  button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+  }
+  .acheter { background-color: #28a745; color: white; }
+  .annuler { background-color: #dc3545; color: white; }
+  .inscrire { background-color: #007bff; color: white; }
+  
+  button:hover {
+    opacity: 0.8;
+  }  
+  button:active {
+    transform: scale(1.1);
+  }
+  
+  .menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+    padding: 10px;
+    margin: 0;
+  }
+  .menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .menu a:hover {
+    color: #ffcc00;
+  }
+  
+  .tableau {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+  }
+  .tableau th {
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    padding: 10px;
+  }
+  .tableau td {
+    padding: 10px;
+  }
+  .tableau tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  .tableau tr:nth-child(odd) {
+    background-color: #ffffff;
+  } 
+  .tableau tr:hover {
+    background-color: #ffe699;
+  }
+  
+  .Image{
+    color: rgb(255, 255, 255);
+  }
+  .galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 90%;
+    margin: 30px auto;
+    padding-inline: 150px;
+  }
+  .galerie img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+  }
+  @media (max-width: 900px) {
+    .galerie {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 600px) {
+    .galerie {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .hero {
+    background-image: url("sl");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  .hero-btn {
+    background-color: #ffcc00;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  .hero-btn:hover {
+    background-color: #ffa500;
+  }
+  
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px 10px;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+footer p:first-child {
+  color: #ffb100;
+  font-weight: 500;
+}
